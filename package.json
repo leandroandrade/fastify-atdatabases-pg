@@ -1,6 +1,6 @@
 {
   "name": "fastify-atdatabases-pg",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "This module provides a way to use postgressql database.",
   "main": "index.js",
   "scripts": {
